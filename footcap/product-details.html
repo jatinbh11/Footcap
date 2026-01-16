@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="stylesheet" href="./assets/css/product-details.css" />
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="header" data-header>
+    <div class="container">
+
+      <div class="overlay" data-overlay></div>
+
+      <a href="index.html" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="Footcap logo">
+      </a>
+
+      <button class="nav-open-btn" data-nav-open-btn>
+        <ion-icon name="menu-outline"></ion-icon>
+      </button>
+
+      <nav class="navbar" data-navbar>
+
+        <button class="nav-close-btn" data-nav-close-btn>
+          <ion-icon name="close-outline"></ion-icon>
+        </button>
+
+        <a href="index.html" class="logo">
+          <img src="./assets/images/logo.svg" width="190" height="50">
+        </a>
+
+        <ul class="navbar-list">
+          <li><a href="index.html" class="navbar-link">Home</a></li>
+          <li><a href="#" class="navbar-link">About</a></li>
+          <li><a href="#" class="navbar-link">Products</a></li>
+          <li><a href="#" class="navbar-link">Shop</a></li>
+          <li><a href="#" class="navbar-link">Blog</a></li>
+          <li><a href="#" class="navbar-link">Contact</a></li>
+        </ul>
+
+        <ul class="nav-action-list">
+          <li>
+            <button class="nav-action-btn">
+              <ion-icon name="search-outline"></ion-icon>
+              <span>Search</span>
+            </button>
+          </li>
+
+          <li>
+            <a href="#" class="nav-action-btn">
+              <ion-icon name="person-outline"></ion-icon>
+              <span>Login / Register</span>
+            </a>
+          </li>
+
+          <li>
+            <button class="nav-action-btn">
+              <ion-icon name="heart-outline"></ion-icon>
+              <data class="nav-action-badge">5</data>
+            </button>
+          </li>
+
+          <li>
+            <button class="nav-action-btn">
+              <ion-icon name="bag-outline"></ion-icon>
+              <data class="nav-action-badge">4</data>
+            </button>
+          </li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PRODUCT DETAILS ================= -->
+  <main>
+    <section class="product-details">
+      <div class="container" id="productDetails">
+        <!-- JS will inject product here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ===============================
+   FEATURES SECTION
+================================= -->
+<section class="features-section">
+  <div class="features-container">
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        ⭐
+      </div>
+      <div class="feature-text">
+        <h4>Trending Styles</h4>
+        <p>from Top Brands</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        💰
+      </div>
+      <div class="feature-text">
+        <h4>Best Prices</h4>
+        <p>on Top Products</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        🔁
+      </div>
+      <div class="feature-text">
+        <h4>Easy Returns</h4>
+        <p>on every order</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <section class="dc-interest-section">
+    <div class="dc-interest-container">
+
+      <!-- Heading -->
+      <h2 class="dc-interest-heading">You might be interested in</h2>
+
+      <!-- Cards Grid -->
+      <div class="dc-interest-grid">
+
+        <!-- Card 1 -->
+        <div class="dc-interest-card">
+          <div class="dc-interest-img">
+            <img src="./assets/images/product-5.jpg" alt="Wrist Watches">
+          </div>
+          <div class="dc-interest-content">
+            <h3>Nike Air Max 270 SE</h3>
+            <p>Min. 50% Off</p>
+            <a href="#" class="dc-interest-btn">Shop Now</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="dc-interest-card">
+          <div class="dc-interest-img">
+            <img src="./assets/images/product-6.jpg" alt="Casual Shirts">
+          </div>
+          <div class="dc-interest-content">
+            <h3>Adidas Sneaker Shoe</h3>
+            <p>Min. 20% Off</p>
+            <a href="#" class="dc-interest-btn">Shop Now</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="dc-interest-card">
+          <div class="dc-interest-img">
+            <img src="./assets/images/product-7.jpg" alt="Trimmers">
+          </div>
+          <div class="dc-interest-content">
+            <h3>Nike Basketball Shoes</h3>
+            <p>Min. 40% Off</p>
+            <a href="#" class="dc-interest-btn">Shop Now</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="dc-interest-card">
+          <div class="dc-interest-img">
+            <img src="./assets/images/product-8.jpg" alt="Sports Shoes">
+          </div>
+          <div class="dc-interest-content">
+            <h3>Simple Fabric Shoes</h3>
+            <p>Min. 30% Off</p>
+            <a href="#" class="dc-interest-btn">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="dc-product-showcase">
+
+    <!-- Section Heading -->
+    <div class="dc-section-header">
+      <h2 class="dc-section-title">Trending Shoes</h2>
+    </div>
+
+    <div class="dc-product-container">
+
+      <!-- Product Card -->
+      <div class="dc-product-card">
+        <div class="dc-product-img">
+          <img src="./assets/images/product-1.jpg" alt="Running Sneaker Shoes">
+        </div>
+
+        <div class="dc-product-info">
+          <span class="dc-product-category">Men</span>
+          <h3 class="dc-product-title">Running Sneaker Shoes</h3>
+          <p class="dc-product-price">Rs 1,500 only</p>
+        </div>
+      </div>
+
+      <!-- Product Card -->
+      <div class="dc-product-card">
+        <div class="dc-product-img">
+          <img src="./assets/images/product-2.jpg" alt="Running Sneaker Shoes">
+        </div>
+
+        <div class="dc-product-info">
+          <span class="dc-product-category">Men / Sports</span>
+          <h3 class="dc-product-title">Leather Mens Shoes</h3>
+          <p class="dc-product-price">Rs 2000 only</p>
+        </div>
+      </div>
+
+      <!-- Product Card -->
+      <div class="dc-product-card">
+        <div class="dc-product-img">
+          <img src="./assets/images/product-3.jpg" alt="Running Sneaker Shoes">
+        </div>
+
+        <div class="dc-product-info">
+          <span class="dc-product-category">Men</span>
+          <h3 class="dc-product-title">Simple Fabric Shoe</h3>
+          <p class="dc-product-price">Rs 1,200 only</p>
+        </div>
+      </div>
+
+      <!-- Product Card -->
+      <div class="dc-product-card">
+        <div class="dc-product-img">
+          <img src="./assets/images/product-4.jpg" alt="Running Sneaker Shoes">
+        </div>
+
+        <div class="dc-product-info">
+          <span class="dc-product-category">Men</span>
+          <h3 class="dc-product-title">Air Jordan 7 Retro</h3>
+          <p class="dc-product-price">Rs 1,800 only</p>
+        </div>
+      </div>
+      <div class="dc-product-card">
+        <div class="dc-product-img">
+          <img src="./assets/images/shoes-image.webp" alt="Running Sneaker Shoes">
+        </div>
+
+        <div class="dc-product-info">
+          <span class="dc-product-category">Men</span>
+          <h3 class="dc-product-title">PUMA
+            Galaxis Shoes </h3>
+          <p class="dc-product-price">Rs 2,500 only</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <footer class="footer">
+
+    <div class="footer-top section">
+      <div class="container">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" alt="Footcap logo">
+          </a>
+
+          <ul class="social-list">
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-pinterest"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="footer-link-box">
+
+          <ul class="footer-list">
+
+            <li>
+              <p class="footer-list-title">Contact Us</p>
+            </li>
+
+            <li>
+              <address class="footer-link">
+                <ion-icon name="location"></ion-icon>
+
+                <span class="footer-link-text">
+                  New Market Bhopal, Madhya Pradesh, India
+                </span>
+              </address>
+            </li>
+
+            <li>
+              <a href="tel:+557343673257" class="footer-link">
+                <ion-icon name="call"></ion-icon>
+
+                <span class="footer-link-text">+557343673257</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="mailto:footcap@help.com" class="footer-link">
+                <ion-icon name="mail"></ion-icon>
+
+                <span class="footer-link-text">footcap@help.com</span>
+              </a>
+            </li>
+
+          </ul>
+
+          <ul class="footer-list">
+
+            <li>
+              <p class="footer-list-title">My Account</p>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+
+                <span class="footer-link-text">My Account</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+
+                <span class="footer-link-text">View Cart</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+
+                <span class="footer-link-text">Wishlist</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+
+                <span class="footer-link-text">Compare</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+
+                <span class="footer-link-text">New Products</span>
+              </a>
+            </li>
+
+          </ul>
+
+          <div class="footer-list">
+
+            <p class="footer-list-title">Opening Time</p>
+
+            <table class="footer-table">
+              <tbody>
+
+                <tr class="table-row">
+                  <th class="table-head" scope="row">Mon - Tue:</th>
+
+                  <td class="table-data">8AM - 10PM</td>
+                </tr>
+
+                <tr class="table-row">
+                  <th class="table-head" scope="row">Wed:</th>
+
+                  <td class="table-data">8AM - 7PM</td>
+                </tr>
+
+                <tr class="table-row">
+                  <th class="table-head" scope="row">Fri:</th>
+
+                  <td class="table-data">7AM - 12PM</td>
+                </tr>
+
+                <tr class="table-row">
+                  <th class="table-head" scope="row">Sat:</th>
+
+                  <td class="table-data">9AM - 8PM</td>
+                </tr>
+
+                <tr class="table-row">
+                  <th class="table-head" scope="row">Sun:</th>
+
+                  <td class="table-data">Closed</td>
+                </tr>
+
+              </tbody>
+            </table>
+
+          </div>
+
+          <div class="footer-list">
+
+            <p class="footer-list-title">Newsletter</p>
+
+            <p class="newsletter-text">
+              Authoritatively morph 24/7 potentialities with error-free partnerships.
+            </p>
+
+            <form action="" class="newsletter-form">
+              <input type="email" name="email" required placeholder="Email Address" class="newsletter-input">
+
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <p class="copyright">
+          &copy; 2026 <a href="#" class="copyright-link">Footcap</a>. All Rights Reserved
+        </p>
+
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- <script src="./assets/js/navbar.js"></script> -->
+  <script src="./assets/js/product.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,672 @@
+/* ===============================
+   PAGE WRAPPER
+================================ */
+.product-details {
+  padding: 50px 20px;
+  background: #f1f3f6;
+  font-family: Arial, sans-serif;
+}
+
+/* ===============================
+   MAIN PRODUCT CONTAINER
+================================ */
+.product-wrapper {
+  max-width: 1400px;
+  margin: auto;
+  background: #fff;
+  border-radius: 6px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 600px 1fr;   /* ⬅️ wider image column */
+  gap: 60px;
+}
+
+/* ===============================
+   LEFT IMAGE SECTION
+================================ */
+.product-left {
+  position: sticky;
+  top: 90px;
+}
+
+.product-image-area {
+  display: flex;
+  gap: 20px;
+}
+
+/* Thumbnails */
+.thumbnail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.thumbnail-list img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border: none;                 /* ⬅️ removed border */
+  cursor: pointer;
+  background: transparent;      /* ⬅️ clean look */
+}
+
+/* Main Image */
+.main-image {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-image img {
+  width: 100%;
+  max-width: 460px;             /* ⬅️ bigger main image */
+  height: 460px;
+  object-fit: contain;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.image-buttons {
+  display: flex;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.image-buttons button {
+  flex: 1;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+
+  /* 🔽 CENTER ICON + TEXT */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;            /* space between icon & text */
+}
+
+
+.add-cart {
+  background: #ff9f00;
+}
+
+.buy-now {
+  background: #fb641b;
+}
+
+/* ===============================
+   RIGHT PRODUCT INFO
+================================ */
+.product-info {
+  padding-right: 30px;
+}
+
+/* Brand */
+.brand {
+  font-size: 16px;              /* ⬅️ bigger */
+  color: #878787;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Title */
+.product-title {
+  font-size: 28px;              /* ⬅️ bigger title */
+  margin: 10px 0;
+  font-weight: 700;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Rating */
+.rating {
+  margin: 14px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rating-badge {
+  background: #388e3c;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.assured {
+  font-size: 14px;
+  color: #2874f0;
+  font-weight: 600;
+}
+
+/* ===============================
+   PRICE
+================================ */
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.special-price {
+  font-size: 34px;              /* ⬅️ much bigger price */
+  font-weight: 800;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #878787;
+  font-size: 18px;
+}
+
+.discount {
+  color: #388e3c;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* ===============================
+   DESCRIPTION
+================================ */
+.description {
+  margin: 18px 0;
+  font-size: 16px;              /* ⬅️ bigger text */
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ===============================
+   OFFERS (WITH ICON – CLEAN COLUMN)
+================================ */
+.offers {
+  margin-top: 26px;
+}
+
+.offers h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.offer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;   /* ✅ one column */
+  gap: 10px;
+}
+
+/* 🔥 KEY PART: GRID ALIGNMENT */
+.offer-item {
+  display: grid;
+  grid-template-columns: 18px 1fr; /* icon | text */
+  column-gap: 10px;
+
+  font-size: 14px;
+  color: #212121;
+  line-height: 1.5;
+}
+
+/* Icon styling */
+.offer-icon {
+  color: #388e3c;        /* Flipkart green */
+  font-size: 14px;
+  margin-top: 3px;       /* vertical alignment */
+}
+
+/* Text */
+.offer-item span {
+  display: block;
+}
+.offer-item span:has(:contains("Bank Offer")) {
+  font-weight: 600;
+}
+.offer-item span a {
+  color: #2874f0;
+  font-weight: 600;
+  margin-left: 4px;
+  text-decoration: none;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .product-wrapper {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .product-left {
+    position: static;
+  }
+
+  .main-image img {
+    max-width: 380px;
+    height: 380px;
+  }
+
+  .product-title {
+    font-size: 24px;
+  }
+}
+
+/* 
+From here Imagesection code start */
+/* ===============================
+   FEATURES SECTION
+================================ */
+
+.features-section {
+  background: #ffffff;
+  padding: 20px 0;
+  border-top: 1px solid #eaeaea;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.features-container {
+  max-width: 1180px;   /* SAME WIDTH AS PRODUCT SECTION */
+  margin: auto;
+  padding: 0 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.feature-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* ADD THIS */
+  gap: 14px;
+  flex: 1;
+}
+.feature-text {
+  text-align: left;   /* keep left like Flipkart */
+}
+
+
+.feature-icon {
+  width: 42px;
+  height: 42px;
+  background: #ffeb3b;
+  color: #1a1a1a;
+  font-size: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-text h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  color: #111;
+}
+
+.feature-text p {
+  font-size: 13px;
+  margin: 2px 0 0;
+  color: #666;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .features-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .feature-box {
+    width: 100%;
+  }
+}
+
+/* New Section Start From here */
+/* ===============================
+   COMMON SECTION STYLES
+================================ */
+section {
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+}
+
+/* ===============================
+   PRODUCT SHOWCASE SECTION
+================================ */
+.dc-product-showcase {
+    padding: 50px 20px;           /* Same padding as product-details */
+    background: #f1f3f6;
+    margin-bottom: 10px;
+}
+
+.dc-section-header {
+    max-width: 1250px;            /* Match container width */
+    margin: 0 auto 30px auto;
+}
+
+.dc-section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #212121;
+}
+
+/* Product Grid */
+.dc-product-container {
+    display: flex;              /* Flex layout */
+    flex-wrap: wrap;            /* Allow multiple rows */
+    justify-content: center;    /* Center all cards horizontally */
+    gap: 30px;                  /* Space between cards */
+    max-width: 1400px;          /* Keep container width same as heading */
+    margin: 0 auto;             /* Center container on page */
+}
+
+
+.dc-product-card {
+    flex: 0 1 230px;   /* Width fixed at 230px, can shrink slightly */
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.dc-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* Image */
+.dc-product-img {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7;
+}
+
+.dc-product-img img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+/* Product Info */
+.dc-product-info {
+    padding: 16px;
+    text-align: center;
+}
+
+.dc-product-category {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.dc-product-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.dc-product-price {
+    font-size: 17px;
+    font-weight: 700;
+    color: #f16e6e;
+}
+
+/* ===============================
+   INTEREST SECTION
+================================ */
+.dc-interest-section {
+    padding: 50px 20px;            /* Match product section */
+    background: #f1f3f6;
+    margin-top: 10px;    
+        /* Gap between sections */
+}
+
+.dc-interest-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* Heading */
+.dc-interest-heading {
+    font-size: 26px;
+    font-weight: 700;
+    color: #212121;
+    margin-bottom: 30px;
+}
+
+/* Grid */
+.dc-interest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Interest Card */
+.dc-interest-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.dc-interest-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+/* Image */
+.dc-interest-img {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dc-interest-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Content */
+.dc-interest-content {
+    margin-left: 16px;
+}
+
+.dc-interest-content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 6px;
+}
+
+.dc-interest-content p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.dc-interest-btn {
+    display: inline-block;
+    background: #2874f0;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.dc-interest-btn:hover {
+    background: #0f5bd9;
+}
+
+/* ===============================
+   RESPONSIVE GRID
+================================ */
+@media (max-width: 1024px) {
+    .dc-interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .dc-product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dc-interest-grid,
+    .dc-product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dc-interest-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dc-interest-content {
+        margin-left: 0;
+        margin-top: 14px;
+    }
+}
+
+
+/* From Here Start a New Section CSS Code  */
+/* Heading */
+.dc-interest-heading {
+    font-size: 26px;
+    font-weight: 700;
+    color: #212121;
+    margin-bottom: 30px;
+}
+
+/* Grid */
+.dc-interest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* Card */
+.dc-interest-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.dc-interest-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+/* Image */
+.dc-interest-img {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dc-interest-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Content */
+.dc-interest-content {
+    margin-left: 16px;
+}
+
+.dc-interest-content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 6px;
+}
+
+.dc-interest-content p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.dc-interest-btn {
+    display: inline-block;
+    background: #2874f0;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.dc-interest-btn:hover {
+    background: #0f5bd9;
+}
+/* Tablet */
+@media (max-width: 1024px) {
+    .dc-interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .dc-interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dc-interest-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dc-interest-content {
+        margin-left: 0;
+        margin-top: 14px;
+    }
+}
+
